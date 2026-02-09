@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PAN Card</title>
+
+<style>
+    body {
+        background: #e6f0ff;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .pan-card {
+        width: 350px;
+        height: 220px;
+        background: #1e5bb8; /* BLUE BACKGROUND */
+        color: white;
+        border-radius: 6px;
+        padding: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    .top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 10px;
+        font-weight: bold;
+    }
+
+    .top-center {
+        text-align: center;
+        font-size: 11px;
+    }
+
+    .middle {
+        display: flex;
+        margin-top: 12px;
+    }
+
+    .photo {
+        width: 80px;
+        height: 90px;
+        border: 1px solid #fff;
+        text-align: center;
+        font-size: 10px;
+        line-height: 90px;
+        background: #ffffff;
+        color: #000;
+    }
+
+    .details {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .details p {
+        margin: 4px 0;
+    }
+
+    .pan-no {
+        margin-top: 10px;
+        font-size: 14px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        background: #ffffff;
+        color: #000;
+        padding: 3px 6px;
+        display: inline-block;
+        border-radius: 3px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="pan-card">
+
+    <div class="top">
+        <div>आयकर विभाग<br>INCOME TAX DEPARTMENT</div>
+        <div class="top-center">
+            भारत सरकार<br>GOVT. OF INDIA
+        </div>
+    </div>
+
+    <div class="middle">
+        <div class="photo">PHOTO</div>
+
+        <div class="details">
+            <p><strong>Name:</strong> YASH KUMAR</p>
+            <p><strong>Father's Name:</strong> RAJESH KUMAR</p>
+            <p><strong>DOB:</strong> 01/01/2003</p>
+
+            <div class="pan-no">ABCDE1234F</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
